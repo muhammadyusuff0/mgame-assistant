@@ -3,7 +3,8 @@
 Asisten multibox untuk **RF Online Next** di Windows: menata window game ke slot di tiap monitor,
 auto-klik SKIP dan "tap to close" lewat OCR atau gambar ikon tanpa menggerakkan mouse, pengingat spawn boss
 dan event, scheduler field boss, kalkulator Farming Node, tab Market (pindai World Market, favorit, harga
-incaran), tautan top-up mitra beserta kode vouchernya, dan pembaruan dari dalam app. Tampilan bisa bahasa
+incaran), tab Remote (mainkan jendela game dari HP atau Mac), tab GPU (pilih kartu grafis tiap game), tautan
+top-up mitra beserta kode vouchernya, dan pembaruan dari dalam app. Tampilan bisa bahasa
 Inggris atau Indonesia, dengan tiga tema.
 
 **Unduh:** installer terbaru ada di halaman [Releases](../../releases/latest). Jalankan
@@ -29,9 +30,11 @@ Repo ini hanya menampung rilis terbaru (installer + `update.json` yang dibaca fi
 | **Dashboard** | Window yang dipantau, Kunci layout, Fokus window dulu, Interval OCR, Alarm berikutnya, peta slot per monitor. Status engine dan tombol Start / Stop ada di header semua tab. |
 | **Layout** | Susun slot di tiap monitor: Preset siap pakai untuk 1 sampai 18 window dalam satu layar, atau tarik sendiri. Pasangkan slot ke app. Engine menarik window ke slot dan menjaganya. |
 | **Apps** | Daftar game/app yang dikelola; tambah dari proses yang berjalan. |
-| **Rules** | Autoskip: deteksi lewat teks (OCR, pola regex), lewat **gambar ikon** yang diambil dari preview, atau keduanya. Rule juga bisa beraksi menurut **isi sebuah bar** (misalnya saat HP tinggal 50%). Area deteksi dengan preview live, rule bisa diarahkan ke slot atau window tertentu, aksi Klik latar / Mouse 2x / Tombol. Bawaan: SKIP dan Tap to close. |
+| **Rules** | Autoskip: deteksi lewat teks (OCR, pola regex), lewat **gambar ikon** yang diambil dari preview, atau keduanya. Rule juga bisa beraksi menurut **isi sebuah bar** (misalnya saat HP tinggal 50%). Area deteksi dengan preview live, rule bisa diarahkan ke slot atau window tertentu, aksi Klik latar / Mouse 1x / Mouse 2x / Tombol. Rule bisa punya **aksi lanjutan**, **berulang tiap waktu tertentu**, dan ditahan selama sebuah teks tampil. Bawaan: SKIP dan Tap to close. |
 | **Boss** | Scheduler field boss (jam + grup, PID karakter, Test). Bawaan mati; mode bot, risiko ToS lebih tinggi. |
-| **Alarm** | Pengingat World/Field/Base/Dungeon Boss dan Duel: bunyi, toast, banner; lead time, ulang, suara, jam tenang, kalibrasi countdown/jam spawn. Tetap berbunyi selama engine jalan walau app ditutup. Bisa dikirim ke Discord/Telegram. |
+| **Remote** | Siarkan satu atau beberapa jendela game (sampai 8) ke app MGame Remote di Mac, iPhone/iPad, atau Android, lalu kendalikan dari sana. Game yang berjalan ditemukan sendiri. App MGame Remote dipasang terpisah. |
+| **GPU** | Pilih kartu grafis yang dipakai tiap game, dan pindahkan game yang sedang jalan ke kartu lain (game ditutup lalu dibuka lagi). |
+| **Alarm** | Pengingat World/Field/Base/Dungeon Boss dan Duel: bunyi, toast, banner; lead time, ulang, suara, jam tenang, kalibrasi countdown/jam spawn. Jadwal bawaan mengikuti panel Schedule di game per 25 Desember 2026. Tetap berbunyi selama engine jalan walau app ditutup. Bisa dikirim ke Discord/Telegram. |
 | **Kalkulator** | Empat kalkulator: Prime Mod, Farming Node (untung per jam per tier, memakai harga hasil pindai Market), Level Sacred Weapon, dan Konversi Material (pilih level, bahannya diisi campuran termurah menurut harga Market; atau isi bahan milikmu untuk saran konversinya). |
 | **Market** | Hasil pindai World Market dalam daftar seperti di game: semua kategori (gear ber-tier, Special Collectible, Consumable, Material, Skillbook), cari dan saring, favorit, **harga incaran** dengan pemberitahuan (app, Windows, Discord/Telegram), riwayat harga dan tanda "di bawah biasanya". Membaca daftar hanya memotret jendela game; gulir dan pindah tab otomatis bersifat opsional. |
 | **Top-up** | Tautan ke mitra resmi MYC Topup dan SelectStart, langsung ke halaman RF Online Next, dan **kode voucher `MGAMEA2026`** yang berlaku di keduanya. |
@@ -70,8 +73,9 @@ Hanya rilis terbaru yang disediakan di sini.
 - App tidak meminta dan tidak menyimpan kata sandi akun game. Ia bekerja dari tangkapan layar jendela game
   (OCR dan pencocokan gambar) serta pesan klik / tombol Windows.
 - Pengaturan dan data tersimpan di PC kamu. Yang keluar dari PC hanya: cek pembaruan dan jadwal bersama
-  (keduanya diunduh dari rilis di repo ini), dan kiriman alarm ke Discord / Telegram kalau kamu sendiri mengisi
-  alamatnya.
+  (keduanya diunduh dari rilis di repo ini), kiriman alarm ke Discord / Telegram kalau kamu sendiri mengisi
+  alamatnya, dan gambar jendela game ke perangkatmu selama kamu menyalakan tab Remote.
+- Tautan tab Remote memuat kunci PC kamu: jangan dibagikan. Tombol **Kunci baru** membuat tautan lama tidak berlaku.
 - Top-up tidak dilakukan di app: tautan dibuka di browser dan pembayaran terjadi di situs mitra.
 - Installer belum ditandatangani. SHA256-nya tertulis di `update.json` pada rilis; cocokkan kalau mengunduh manual.
 
